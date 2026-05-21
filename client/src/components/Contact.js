@@ -22,7 +22,7 @@ function Contact() {
 
     try {
       const res = await axios.post(
-        https://portfolio-backend-yxxw.onrender.com/api/contact,
+        "https://portfolio-backend-yxxw.onrender.com/api/contact",
         formData
       );
 
