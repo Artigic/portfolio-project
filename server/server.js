@@ -9,7 +9,12 @@ const app = express();
 
 app.use(
   cors({
-    origin: "http://localhost:3000",
+    origin: [
+      "http://localhost:3000",
+      "https://portfolio-project-ashen-xi.vercel.app/",
+    ],
+    methods: ["GET", "POST"],
+    credentials: true,
   })
 );
 app.use(express.json());
